@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Aurora Studio - Contact us for your next project">
+    <title>Aurora Studio - Contact Us</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="header">
+        <div class="header__container container">
+            <a href="index.html" class="logo">Aurora Studio</a>
+            
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav" aria-label="Main navigation">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Home</a></li>
+                    <li><a href="about.html" class="nav__link">About</a></li>
+                    <li><a href="contact.html" class="nav__link nav__link--active">Contact</a></li>
+                    <li><a href="contact.html" class="nav__link nav__link--cta">Get Started</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" style="min-height: 400px;">
+            <div class="container hero__content">
+                <h1 class="hero__title">Get In Touch</h1>
+                <p class="hero__subtitle">Have a project in mind? Let's discuss how we can help bring your vision to life</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="contact__container">
+                    <!-- Contact Form -->
+                    <div class="contact__form">
+                        <h2 style="font-family: var(--font-primary); margin-bottom: 1.5rem;">Send Us a Message</h2>
+                        <form action="#" method="post">
+                            <div class="form__group">
+                                <label for="name" class="form__label">Name *</label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    class="form__input" 
+                                    required 
+                                    placeholder="Your full name"
+                                >
+                            </div>
+
+                            <div class="form__group">
+                                <label for="email" class="form__label">Email *</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    class="form__input" 
+                                    required 
+                                    placeholder="your.email@example.com"
+                                >
+                            </div>
+
+                            <div class="form__group">
+                                <label for="subject" class="form__label">Subject *</label>
+                                <select id="subject" name="subject" class="form__select" required>
+                                    <option value="">Select a subject...</option>
+                                    <option value="web-design">Web Design</option>
+                                    <option value="development">Development</option>
+                                    <option value="branding">Brand Identity</option>
+                                    <option value="mobile-app">Mobile App</option>
+                                    <option value="seo">SEO Services</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="message" class="form__label">Message *</label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    class="form__textarea" 
+                                    required 
+                                    placeholder="Tell us about your project..."
+                                ></textarea>
+                            </div>
+
+                            <button type="submit" class="form__button">Send Message</button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="contact__info">
+                        <article class="info-card">
+                            <div class="info-card__icon" aria-hidden="true">📍</div>
+                            <h3>Office Location</h3>
+                            <p>123 Creative Street<br>
+                            Design District<br>
+                            San Francisco, CA 94103</p>
+                        </article>
+
+                        <article class="info-card">
+                            <div class="info-card__icon" aria-hidden="true">📧</div>
+                            <h3>Email Us</h3>
+                            <p>General: hello@aurorastudio.com<br>
+                            Support: support@aurorastudio.com<br>
+                            Careers: careers@aurorastudio.com</p>
+                        </article>
+
+                        <article class="info-card">
+                            <div class="info-card__icon" aria-hidden="true">📞</div>
+                            <h3>Call Us</h3>
+                            <p>Main Office: (555) 123-4567<br>
+                            Support: (555) 123-4568<br>
+                            Mon-Fri: 9:00 AM - 6:00 PM PST</p>
+                        </article>
+
+                        <div class="map-placeholder">
+                            <p>🗺️ Map Placeholder<br>
+                            <small>(Google Maps embed would go here)</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Table Section -->
+        <section class="section section--bg">
+            <div class="container">
+                <h2 class="section__title">Service Packages</h2>
+                <p class="section__subtitle">Choose the package that fits your needs</p>
+                
+                <table style="width: 100%; border-collapse: collapse; background: white; border-radius: 0.5rem; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <thead>
+                        <tr style="background: linear-gradient(135deg, #6366f1, #ec4899); color: white;">
+                            <th style="padding: 1rem; text-align: left; font-family: var(--font-primary);">Package</th>
+                            <th style="padding: 1rem; text-align: left; font-family: var(--font-primary);">Features</th>
+                            <th style="padding: 1rem; text-align: left; font-family: var(--font-primary);">Timeline</th>
+                            <th style="padding: 1rem; text-align: right; font-family: var(--font-primary);">Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid #e5e7eb;">
+                            <td style="padding: 1rem; font-weight: 600;">Starter</td>
+                            <td style="padding: 1rem; color: #6b7280;">Basic website, 5 pages, responsive design</td>
+                            <td style="padding: 1rem; color: #6b7280;">2-3 weeks</td>
+                            <td style="padding: 1rem; text-align: right; font-weight: 600; color: #6366f1;">$2,500</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #e5e7eb;">
+                            <td style="padding: 1rem; font-weight: 600;">Professional</td>
+                            <td style="padding: 1rem; color: #6b7280;">Custom design, 10 pages, CMS, SEO optimization</td>
+                            <td style="padding: 1rem; color: #6b7280;">4-6 weeks</td>
+                            <td style="padding: 1rem; text-align: right; font-weight: 600; color: #6366f1;">$5,500</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #e5e7eb;">
+                            <td style="padding: 1rem; font-weight: 600;">Enterprise</td>
+                            <td style="padding: 1rem; color: #6b7280;">Full web application, unlimited pages, custom features</td>
+                            <td style="padding: 1rem; color: #6b7280;">8-12 weeks</td>
+                            <td style="padding: 1rem; text-align: right; font-weight: 600; color: #6366f1;">$12,000+</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 1rem; font-weight: 600;">Mobile App</td>
+                            <td style="padding: 1rem; color: #6b7280;">iOS & Android app, backend integration</td>
+                            <td style="padding: 1rem; color: #6b7280;">12-16 weeks</td>
+                            <td style="padding: 1rem; text-align: right; font-weight: 600; color: #6366f1;">$25,000+</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p style="text-align: center; margin-top: 2rem; color: #6b7280;">
+                    <em>All packages include 3 months of free support and maintenance. Custom quotes available upon request.</em>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__section">
+                    <h3>Aurora Studio</h3>
+                    <p>Creating digital experiences that inspire and engage. Let's build something amazing together.</p>
+                </div>
+                
+                <div class="footer__section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer__links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h3>Services</h3>
+                    <ul class="footer__links">
+                        <li><a href="index.html#services">Web Design</a></li>
+                        <li><a href="index.html#services">Development</a></li>
+                        <li><a href="index.html#services">Branding</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h3>Contact</h3>
+                    <p>Email: hello@aurorastudio.com<br>
+                    Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2025 Aurora Studio. All rights reserved. | Images from Unsplash</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
